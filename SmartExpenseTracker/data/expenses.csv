@@ -1,0 +1,27 @@
+id,date,category,amount,description
+
+1,2025-01-05,Food,250.0,Breakfast at cafe
+2,2025-01-08,Travel,180.0,Auto to office
+3,2025-01-12,Bills,999.0,Electricity bill
+4,2025-01-18,Shopping,1200.0,Clothes purchase
+5,2025-01-22,Health,450.0,Medicines
+6,2025-01-25,Entertainment,300.0,Movie night
+7,2025-01-28,Education,700.0,Online course
+8,2025-01-30,Other,200.0,Misc expense
+9,2025-02-03,Food,350.0,Lunch
+10,2025-02-07,Travel,220.0,Bus pass
+11,2025-02-10,Bills,1200.0,Internet bill
+12,2025-02-14,Shopping,1500.0,Valentine gift
+13,2025-02-18,Health,600.0,Doctor visit
+14,2025-02-20,Entertainment,400.0,Concert
+15,2025-02-23,Education,800.0,Books
+16,2025-02-27,Other,300.0,Stationery
+17,2025-03-02,Food,280.0,Breakfast
+18,2025-03-06,Travel,150.0,Auto
+19,2025-03-10,Bills,1100.0,Electricity
+20,2025-03-14,Shopping,1700.0,Shoes
+21,2025-03-18,Health,500.0,Pharmacy
+22,2025-03-22,Entertainment,450.0,Streaming
+23,2025-03-25,Education,900.0,Course fee
+24,2025-03-29,Other,350.0,Gifts
+25,2025-03-30,Food,600.0,Dinner outing
